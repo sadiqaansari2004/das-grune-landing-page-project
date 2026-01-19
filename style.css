@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+main {
+    width: 100%;
+    background-color: #d5ff40;
+}
+
+nav {
+    /* background-color: blue; */
+    padding: 30px 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .part2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+nav h2 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+nav a {
+    font-size: 20px;
+    font-weight: 500;
+    color: #555353;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+section {
+    /* background-color: red; */
+    padding: 60px 100px;
+}
+
+section .hero-text1 {
+    /* background-color: red; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+}
+
+.hero-text1 h1 {
+    font-size: 170px;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 170px;
+}
+
+.hero-text1 .video {
+    height: 100px;
+    width: 300px;
+    background-color: black;
+    background-image: url(https://images.unsplash.com/photo-1768185595034-69de2bfe7848?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1NXx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+.video .play {
+    height: 100%;
+    width: 30%;
+    background-color: black;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play i {
+    color: #fff;
+    font-size: 45px;
+}
+
+section .hero-text2 {
+    /* background-color: red;  */
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+}
+
+.hero-text2 h1 {
+    font-size: 170px;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 170px;
+}
+
+.hero-text2 p {
+    font-size: 20px;
+    width: 500px;
+    font-weight: 500;
+    color: #555353;
+    margin-bottom: 30px;
+}
+
+.image {
+    height: 500px;
+    width: 90%;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    margin-left: 5%;
+    background-color: red;
+    background-image: url(https://plus.unsplash.com/premium_photo-1675198764235-2dc2b37146c9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bmF0dXJlJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+}
+
+.image .arrow {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: #000000;
+    border: 3px solid #666666;
+    position: absolute;
+    right: 5%;
+    top: -25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow i {
+    font-size: 60px;
+    color: #d5ff40;
+
+}
+
+.hero-text3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.hero-text3 .links {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #555353;
+    border: 2px solid #3e3d3d;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.links a:hover {
+    border: 2px solid #fff;
+}
+
+.hero-text3 hr {
+    width: 50%;
+    height: 2px;
+    background-color: #ccc6c6;
+    border: none;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #202020;
+    color: #fff;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.foot1 h2 {
+    font-size: 50px;
+    font-weight: 900;
+    width: 50%;
+    /* background-color: red; */
+    margin-left: 5%;
+}
+
+.foot1 p {
+    width: 50%;
+    margin-left: 5%;
+    font-size: 12px;
+    color: grey;
+    text-align: justify;
+}
+
+.foot2 {
+    padding-top: 20px;
+    /* background-color: red; */
+}
+
+.foot-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding-bottom: 10px;
+
+}
+
+.foot-links a {
+    font-size: 12px;
+    text-decoration: none;
+    gap: 50px;
+    color: grey;
+    border: 2px solid grey;
+    padding: 10px 20px;
+    border-radius: 50px;
+
+}
+
+.foot-links a:hover {
+    border: 2px solid #fff;
+}
+
+.foot-links i {
+    margin-right: 5px;
+    font-size: 15px;
+}
+
+
+/* =======================
+   MOBILE RESPONSIVE CSS
+   ======================= */
+
+@media (max-width: 768px) {
+
+    /* Global spacing */
+    nav,
+    section {
+        padding: 20px;
+    }
+
+    /* NAVBAR */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav .part2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    /* HERO SECTION */
+    .hero-text1,
+    .hero-text2,
+    .hero-text3 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .hero-text1 h1,
+    .hero-text2 h1 {
+        font-size: 70px;
+        line-height: 80px;
+    }
+
+    .hero-text2 p {
+        width: 100%;
+        font-size: 16px;
+        margin-bottom: 0;
+    }
+
+    /* VIDEO */
+    .hero-text1 .video {
+        width: 220px;
+        height: 80px;
+        margin-top: 20px;
+    }
+
+    .video .play {
+        width: 35%;
+    }
+
+    .play i {
+        font-size: 30px;
+    }
+
+    /* HERO LINKS */
+    .hero-text3 .links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-text3 hr {
+        width: 100%;
+    }
+
+    /* IMAGE SECTION */
+    .image {
+        height: 300px;
+        width: 100%;
+        margin-left: 0;
+        border-radius: 30px 30px 0 0;
+    }
+
+    .image .arrow {
+        height: 70px;
+        width: 70px;
+        top: -20px;
+    }
+
+    .arrow i {
+        font-size: 40px;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .foot1 h2,
+    .foot1 p {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .foot1 h2 {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .foot1 p {
+        font-size: 14px;
+    }
+
+    .foot2 {
+        padding-top: 30px;
+    }
+
+    .foot-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
